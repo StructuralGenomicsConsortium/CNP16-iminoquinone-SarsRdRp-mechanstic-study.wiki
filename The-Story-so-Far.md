@@ -13,3 +13,4 @@ Plan to make the original hits：
 and the starting materials were ordered:
 
 ![SM purchased](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/assets/147162201/c47f125a-5955-4350-9e4e-dc97f06cfd01)
+
