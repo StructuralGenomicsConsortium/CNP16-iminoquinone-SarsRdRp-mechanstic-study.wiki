@@ -1,0 +1,1 @@
+Current synthetic chemistry involved can be found [here](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/issues/2).
