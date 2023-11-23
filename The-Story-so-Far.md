@@ -1,1 +1,1 @@
-
+The initial hit RA-0001351 has been made, and currently trying to deliberately make the cysteine adducts.
