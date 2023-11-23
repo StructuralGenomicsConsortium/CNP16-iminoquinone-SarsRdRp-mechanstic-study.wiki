@@ -9,7 +9,7 @@
 ### Synthetic Chemistry
 [[Synthetic Chemistry Overview]]
 
-[[Desirable Compounds Not Yet Synthesised]]
+
 
 ### Available Assays and Controls
 
