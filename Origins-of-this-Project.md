@@ -1,4 +1,4 @@
-A few iminoquinone hits are found potent inhibition activities against SARS-COV-2 RdRp. But they were also found highly reactive towards GSH.
+Several iminoquinone hits were found to be potent inhibitors against SARS-COV-2 RdRp. They were also found to be highly reactive towards GSH. These suggest the molecule is acting as a covalent modifier of a cysteine residue on the protein.
 
 The details of the initial hit are shown below:
 
@@ -8,5 +8,5 @@ The details of the initial hit are shown below:
 
 **IC50 = 1 µM**
 
-The current aim of this study is to find out the site on the iminoquinone that cysteine in SARS-COV-2 RdRp binds. Then the modification of the structure of the hits can be conducted.
+The current aim of this study is to find out the site on the iminoquinone that cysteine reacts (i.e. what is formed? what should we use as a reagent that is a proxy for GSH or protein-bound SH?) It might then be possible to modify the molecule so that the reactivity can be modulated. 
 
