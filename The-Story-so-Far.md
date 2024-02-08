@@ -1,4 +1,4 @@
-The initial hit RA-0001351 has been made (details in [Issue 2](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/issues/2)), and cysteine adducts are currently trying to be made (Xin - link to current efforts).
+The initial hit RA-0001351 has been made (details in [Issue 2](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/issues/2)), and cysteine adducts are currently trying to be made (first attempt also described in [Issue 2](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/issues/2)).
 
 We are wanting to understand how the iminoquinone reacts with the cysteine SH in the protein. To study this (and to understand the reactivity with GSH) we need a proxy for the reactive SH groups. The question of which reagent to use was discussed in [Issue 1](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/issues/1).
 
