@@ -1,1 +1,1 @@
-Welcome to the CNP16-iminoquinone-SarsRdRp-mechanstic-study wiki!
+Welcome to wiki for this Open Chemistry Networks project. You can read about the project origins and the story so far using the links to the right. Active threads of the project are described in the Issues (link above).
