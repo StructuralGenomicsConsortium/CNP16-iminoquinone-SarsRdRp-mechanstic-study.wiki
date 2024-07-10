@@ -7,3 +7,11 @@ Efforts have been made to try to synthesize cysteine adducts (first attempt also
 The reaction of RA-0001351 with protected cysteine was conducted using a buffer identical to that used in the gel-based assay (excluding 0.01% Triton X-100) to confirm the formation of the synthesized adduct under these conditions. Initially, the reaction yielded only a trace signal of the adduct. However, after multiple attempts and troubleshooting, it was determined that the solubility of RA-0001351 in the buffer was the issue. Subsequently, increasing the amount of DMSO to solubilize RA-0001351 resulted in a significant signal of the adduct being successfully observed using LC-MS (see [issue 7](https://github.com/StructuralGenomicsConsortium/CNP16-iminoquinone-SarsRdRp-mechanstic-study/issues/7)).
 
 To provide additional evidence demonstrating that sulfur binds to nitrogen in the adduct, two proxies, 4-nitrophenol and 4-bromophenol, were used as substrates to react with RA-0001351, resulting in the synthesis of corresponding adducts. Efforts have been made to grow crystals from these two adducts, and their crystal samples have been sent to the National Crystallography Service (NCS) for structure determination.
+
+Next Steps:
+
+Seek Theoretical Support:
+Reach out to computational chemists for theoretical support, such as Density Functional Theory (DFT) calculations, to determine the reaction mechanisms of RA-0001351 with cysteine. This will help validate and further understand the binding interactions between sulfur and nitrogen in the adduct.
+
+Test Additional Hits:
+Test the other two purchased hits, RA-0001663 and RA-0001664, with protected cysteine to observe if signals of corresponding adducts can be detected using LC-MS. This experimentation will expand the scope of understanding for these compounds' interactions with cysteine residues.
