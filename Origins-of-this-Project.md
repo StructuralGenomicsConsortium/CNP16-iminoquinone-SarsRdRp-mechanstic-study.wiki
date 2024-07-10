@@ -1,4 +1,7 @@
-Several iminoquinone hits were found to be potent inhibitors against SARS-COV-2 RdRp (@qxsml can we add any data here? We need also to credit the person who did the assay). They were also found to be highly reactive towards GSH (@qxsml ditto - it would be nice to show the data if we can, either here or in the file diary). These findings suggest the molecule is acting as a covalent modifier of a cysteine residue on the protein.
+An iminoquinone hit, RA-0001351, was initially identified as active against SARS-CoV-2 Nsp12 (RdRp) using both the PicoGreen Assay and a gel-based assay conducted by Dr. Egor Tchesnokov in Professor Matthias Gotte's lab. Subsequent hit expansion at UNC focused on establishing structure-activity relationships (SAR). However, these compounds have shown high reactivity towards glutathione (GSH). Relevant data on the reactivities of analogues can be found [here](https://github.com/user-attachments/files/16164447/RdRp.covalent.series.pptx).
+
+
+This study aims to pinpoint the site of cysteine modification on RA-0001351 and elucidate its interaction with cysteine residues within the protein. Specifically, the investigation seeks to identify the specific chemical changes that occur upon cysteine reaction (e.g., product formation) and identify suitable reagents that mimic the behavior of GSH or protein-bound thiol groups. This understanding may enable targeted modifications to regulate the compound's reactivity, potentially enhancing its affinity for proteins or reducing its reactivity towards GSH.
 
 The details of the initial hit are shown below:
 
@@ -8,5 +11,5 @@ The details of the initial hit are shown below:
 
 **IC50 = 1 µM**
 
-The current aim of this study is to find out the site on the iminoquinone that cysteine reacts (i.e., what is formed? what should we use as a reagent that is a proxy for GSH or protein-bound SH?) It might then be possible to modify the molecule so that the reactivity can be modulated (e.g. make it more reactive to protein, or less reactive to GSH). 
+
 
