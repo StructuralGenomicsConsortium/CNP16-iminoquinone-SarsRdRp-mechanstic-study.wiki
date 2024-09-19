@@ -15,8 +15,8 @@ The reaction of RA-0001351 with protected cysteine was conducted using a buffer 
 To provide additional evidence that sulfur binds to nitrogen in the adduct, two proxies, 4-nitrophenol and 4-bromophenol, were used as substrates to react with RA-0001351, resulting in the synthesis of the corresponding adducts. Crystallization efforts were made for both adducts, and their crystal samples were sent to the National Crystallography Service (NCS) for structure determination, which confirmed the desired structure (**Figure 1**).
 
 **Figure 1:**
-![image](https://github.com/user-attachments/assets/9c9689f9-db31-4eb1-8228-ab03645cb71d)
-![image](https://github.com/user-attachments/assets/3b53a967-680c-4f39-abcb-061800118af8)
+
+![image](https://github.com/user-attachments/assets/9c9689f9-db31-4eb1-8228-ab03645cb71d)![image](https://github.com/user-attachments/assets/3b53a967-680c-4f39-abcb-061800118af8)
 
 
 
